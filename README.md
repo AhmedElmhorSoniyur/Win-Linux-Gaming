@@ -1,7 +1,8 @@
 # 🎮 Win Linux Gaming
 <p align="center">
-  <img src="1792258241488.jpg" width="200" alt="Win-Linux-Gaming Logo">
+  <img src="(logo.jpg).jpg" width="200" alt="Win-Linux-Gaming Logo">
 </p>
+
 
 **شغّل ألعاب الكمبيوتر القديمة والحديثة على لينكس منت، من غير ما تظبط حاجة بإيدك.**
 *Play your PC games on Linux Mint with no manual tweaking.*
