@@ -1,102 +1,53 @@
-# 🎮 Win Linux Gaming
+
 <p align="center">
   <img src="(logo.jpg).jpg" width="200" alt="Win-Linux-Gaming Logo">
 </p>
 
+<h1 align="center">🎮 Win Linux Gaming</h1>
 
-**شغّل ألعاب الكمبيوتر القديمة والحديثة على لينكس منت، من غير ما تظبط حاجة بإيدك.**
-*Play your PC games on Linux Mint with no manual tweaking.*
+<p align="center">
+  <strong>Play your PC games on Linux Mint with no manual tweaking.</strong><br>
+  Made in Egypt 🇪🇬 • Idea & Management: <strong>Ahmed Elmhor</strong>
+</p>
 
-صُنع في مصر 🇪🇬 • فكرة وإدارة: **Ahmed Elmhor**
+<p align="center">
+  <a href="#-english"><strong>English</strong></a> • <a href="#-العربية"><strong>العربية</strong></a>
+</p>
 
 ---
 
-## ✨ البرنامج بيعمل إيه؟
+## 🇬🇧 English
 
-- **حاويات ذكية:** كل لعبة بتاخد إعداداتها لوحدها حسب نوع اللعبة وحسب جهازك.
-- **Proton و Wine مع بعض:** البرنامج بيبدأ بـ Proton. لو اللعبة مطلّعتش صورة أو وقعت، بيجرّبها بـ Wine لوحده.
-- **الشاشة بمقاس اللعبة:** اللعبة بتفتح بمقاسها الأصلي في نص الشاشة. وزرار «⛶ ملء الشاشة» بيخليها تفرش الشاشة كلها.
-- **الدراعات الصيني شغالة:** أي دراع USB بيبان للعبة كأنه دراع Xbox. السرعة على R2، والدراع الشمال بيشتغل زي الأسهم، وفيه شاشة ظبط مرسومة لو احتجتها.
-- **الصوت بيتظبط لوحده** على PipeWire أو PulseAudio.
-- **حماية الجهاز:**
-  - اللعبة التقيلة لو خلّصت الرام، هي اللي بتتقفل مش الجهاز.
-  - زرار «⏹ إيقاف اللعبة» بيقفلها فعلاً.
-- **Ctrl** (ضغطة سريعة لوحده) وانت بتلعب: الماوس يظهر فوق قايمة البرنامج (ملء الشاشة، إيقاف، قفل اللعبة). ضغطة تانية ترجعك للعبة.
-- **زرار ⊞:** ضغطة = اللعبة تصغر وترجع للسطح. **ماسكه ثانيتين** = قفل اللعبة بالعافية لو هنجت.
-- **سطح مكتب كامل** بقرص C: وقرص D: للألعاب، وسلة محذوفات.
-- **عربي / English** من أول اختيار في القايمة.
+### ✨ What does it do?
 
-## 🧠 الحاوية بتختار الإعدادات إزاي؟
+- **Smart Containers:** Each game gets its own automatic configuration tailored to the game type and your hardware.
+- **Proton & Wine Together:** Starts with Proton by default. If the game shows a black screen or crashes, it automatically falls back to Wine.
+- **Native Aspect Ratio:** Games open at their native resolution centered on screen. The «⛶ Fullscreen» button stretches it across the whole display.
+- **Generic USB Gamepads Supported:** Any USB controller appears as an Xbox controller. Throttle on R2, left stick mapped to D-pad, plus a visual mapping screen if needed.
+- **Automatic Audio Setup:** Works seamlessly with PipeWire or PulseAudio.
+- **System Protection:**
+  - If a heavy game runs out of RAM, only the game closes — your system stays safe.
+  - The «⏹ Stop Game» button cleanly terminates the process.
+- **Quick `Ctrl` Tap** while playing: Releases the mouse over the app bar (Fullscreen, Stop, Force Kill). Tap again to return to the game.
+- **Super (`⊞`) Key:** Single tap minimizes to desktop. **Hold for 2 seconds** to force-kill a frozen game.
+- **Full Virtual Desktop** with `C:` drive, `D:` drive for games, and a Recycle Bin.
+- **Arabic / English** available right from the first menu option.
 
-1. بتقرا ملف اللعبة نفسه: سنتها، ونوع DirectX، وهل هي 32 ولا 64 بت. وبتشوف كارت الشاشة والرام.
-2. لو اللعبة معروفة، بتاخد إعداداتها الجاهزة من قاعدة البرنامج ومن protonfixes بتاعة Proton.
-3. لو اللعبة مطلّعتش صورة، المرة الجاية بتفتحها شاشة كاملة مباشرة. ولو برضه مطلّعتش، بتشغّلها بـ Wine.
-4. لو اللعبة وقعت بـ Proton، المرة الجاية بتشغّلها بـ Wine. ولو وقعت بالاتنين، بترجّعها لـ Proton.
-5. لو لعبة هنّجت الجهاز، بتفتكرها وتسألك قبل ما تشغّلها تاني.
+### 🧠 How does the container pick settings?
 
-## 📦 التسطيب
+1. Reads the game executable itself: release year, DirectX version, and 32-bit vs. 64-bit architecture, while checking your GPU and RAM.
+2. If the game is known, it applies tested presets from the app database and Proton's `protonfixes`.
+3. If the game shows no video, the next launch opens directly in fullscreen. If it still fails, it switches to Wine.
+4. If the game crashes under Proton, the next launch tries Wine. If both fail, it resets back to Proton.
+5. If a game freezes your system, it remembers and warns you before launching it again.
 
-### الطريقة الأولى: النسخة الجاهزة (الأسهل) ⭐
+### 📦 Installation
 
-أول ما تفتح البرنامج بيظهرلك «🚀 التجهيز الكامل»: دوس «ابدأ التجهيز» مرة واحدة، وهو بيجهّز لوحده Proton وWine والمكتبات ودعم 32 بت وموسيقى MIDI وcnc-ddraw. بيطلب كلمة السر مرة واحدة في الأول، وبعدها سيبه يخلّص.
+#### Option 1: Full Bundle (Recommended) ⭐
 
-1. نزّل الملف المضغوط من صفحة **Releases**.
-2. فك الضغط في الفولدر الرئيسي بتاعك (Home):
+On first launch, a «🚀 Full Setup» screen appears: click «Start Setup» once, and it automatically installs Proton, Wine, required libraries, 32-bit support, MIDI music, and `cnc-ddraw`. It asks for your password once at the beginning, then finishes on its own.
+
+1. Download the archive from the **Releases** page.
+2. Extract it to your Home folder:
    ```bash
    tar -xf win-linux-gaming-full.tar.gz -C ~
-   ```
-3. سطّب البرنامج:
-   ```bash
-   sudo apt install ./win-linux-gaming_0.85_all.deb
-   ```
-4. حط ألعابك في فولدر **~/العاب**، وهتظهر لوحدها جوه البرنامج على إنها القرص **D:**.
-
-### الطريقة التانية: البرنامج لوحده
-
-```bash
-sudo apt install ./win-linux-gaming_0.85_all.deb
-```
-
-أول مرة بيحمّل **GE-Proton** والمكتبات مرة واحدة بس، وبيحتفظ بيهم على جهازك.
-
-**محتاج:** Linux Mint 21 أو أحدث (أو Ubuntu 22.04 وأحدث). ويُفضّل تسطّب `wine` من مدير البرامج للألعاب القديمة.
-
-## ✅ الألعاب اللي اتجربت
-
-**الجهاز اللي اتجربت عليه:** AMD A8-5500B • Radeon HD 7560D (من غير Vulkan) • رام 6 جيجا • Linux Mint 22.2
-
-| اللعبة | الحالة | ملاحظات |
-|---|---|---|
-| eFootball PES 2021 | ✅ صوت وصورة | على جرافيك منخفض |
-| GTA Vice City (GTA-8 / GTA-9) | ✅ | |
-| Counter-Strike 1.6 | ✅ | |
-| Counter-Strike Condition Zero | ✅ | |
-| Medal of Honor | ✅ | |
-| Stronghold Crusader (حرب الكفار) | ✅ | |
-| Road Rash (موتوسيكلات) | ✅ | أول مرة: ⋮ ← «📦 تسطيب اللعبة». الرسم بـ cnc-ddraw لوحده |
-| Disney's Tarzan | ✅ | |
-| Captain Claw | ✅ | |
-| Zuma Deluxe / زومه | ✅ | |
-| Feeding Frenzy (سمك) | ✅ | لو مفيش صوت، شغّل الصوت من إعدادات اللعبة نفسها |
-| Feeding Frenzy 2 (السمكة الحديثة) | ✅ | |
-| Chicken Invaders 5 (الفراخ) | ✅ بـ Wine | بتتفتح بـ Wine لوحدها. لو محتاجة، ⋮ ← «📦 تسطيب اللعبة» |
-| Subway Surfers (صبوي) | ✅ | |
-| بيت جحا | ✅ | |
-| النطاط | ✅ | |
-| AIMP (برنامج موسيقى) | ✅ | البرامج كمان بتشتغل |
-
-> الألعاب الحديثة بتشتغل عن طريق Proton، وأداؤها بيبقى أحسن على كارت شاشة بيدعم **Vulkan**.
-> نسخ **Steam** من الألعاب لازم تشتغل من جوه Steam بحسابك.
-
-## ❓ مشاكل شائعة
-
-- **اللعبة من غير صوت:** اتأكد الأول من إعدادات الصوت جوه اللعبة. بعدها جرّب «🔊 تجربة الصوت» من قايمة الحاوية.
-- **رسالة «Unable to create interface ISteamClient»:** دي نسخة Steam، شغّلها من جوه Steam.
-- **الماوس مش راضي يخرج من اللعبة:** دوس **Ctrl** ضغطة سريعة. ولو اللعبة هنجت امسك زرار **⊞** ثانيتين.
-- **الدراع مش شغال:** دوس زرار **ANALOG** لحد ما النور الأحمر يولّع، وبعدين افتح صفحة «أذرع التحكم».
-- **اللعبة مش راضية تشتغل خالص:** من النقط التلاتة ⋮ جنب اللعبة، اختار «🍷 جرّبها بـ Wine».
-
-## 🙏 شكر
-
-الفكرة مستوحاة من **Winlator**.
-البرنامج قايم على **Wine** و **Proton / GE-Proton** و **protonfixes / umu-database** و **SDL_GameControllerDB**.
